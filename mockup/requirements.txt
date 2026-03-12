@@ -1,0 +1,7 @@
+streamlit>=1.30.0
+
+# Tilføjes når API-integration bygges:
+# anthropic          # Claude API til LLM-syntese
+# qdrant-client      # Vektordatabase til autoritative kilder + rådgivningssvar
+# sentence-transformers  # Embedding-model (multilingual-e5-large)
+# httpx              # HTTP-kald til Elicit API
